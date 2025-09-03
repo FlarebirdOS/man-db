@@ -1,6 +1,6 @@
 pkgname=man-db
 pkgver=2.13.1
-pkgrel=1
+pkgrel=2
 pkgdesc="A utility for reading man pages"
 arch=('x86_64')
 url="https://www.nongnu.org/man-db/"
@@ -13,9 +13,9 @@ depends=(
     'gdbm'
     'glibc'
     'groff'
-    'gzip'
     'less'
     'libpipeline'
+    'libseccomp'
     'zlib'
 )
 backup=(etc/man_db.conf)
